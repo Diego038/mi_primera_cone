@@ -1,0 +1,39 @@
+.div1{
+padding-top: 2%;
+padding-bottom: 2%;
+padding-left: 2%;
+padding-right: 2%;
+background-color: blueviolet;
+width: 300px;
+border-radius: 30px;
+margin:  15px 50px 25px 20px;
+border: 1px solid black;
+}
+
+.div2{
+padding: 2%;
+background-color: palevioletred;
+width: 300px;
+border-radius: 30px;
+height: 150px;
+border: 1px solid black;
+margin:  15px 50px 25px 20px;
+}
+
+.div3{
+padding-top: 2%;
+padding-bottom: 2%;
+padding-left: 2%;
+padding-right: 2%;;
+background-color: red;
+width: 300px;
+border-radius: 30px;
+height: 150px;
+margin:  15px 50px 25px 20px;
+border: 1px solid black;
+
+}
+
+body{
+    background-color: gray  ;
+}
