@@ -1,0 +1,18 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body{
+    background-color: black ;
+    color: red;
+
+}
+.f1{
+    color: brown;
+}
+
+.header{
+    background-color: gray;
+    font-size: 30px;
+    -webkit-text-stroke: 2px black;
+}
